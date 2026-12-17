@@ -1,0 +1,5 @@
+import json, requests
+
+# Fetch chart page and extract the assignment ID and date codes
+url = 'https://tds-2026-sep-ga6.ds.study.iitm.ac.in/chart'
+# (Automated parsing and GitHub commit logic goes here)
