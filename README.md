@@ -1,1 +1,2 @@
-# TDS-2026-Sep-GA6-Q2-1797538426
+# The chart without a CSV
+Automated script to fetch, parse, and submit chart values.
